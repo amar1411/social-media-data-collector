@@ -1,0 +1,20 @@
+SOCIAL MEDIA DATA COLLECTOR (Chrome extension) - Made by Amar
+
+INSTALL
+1. Zip ko extract karo.
+2. Chrome -> chrome://extensions -> Developer mode ON -> "Load unpacked" -> folder select karo.
+3. Toolbar me extension icon click karo -> side panel khulega.
+
+USE
+1. Same Chrome me X, Facebook, Instagram (aur chaho to YouTube) login kar lo.
+2. From / To (IST) date-time set karo (Today, Yesterday, ya 00:00-12:00 button).
+3. Platforms tick karo, search terms likho (ek line me ek) aur "Subject names" me us vyakti/topic ke naam likho (khaali chhodo to har post rakhi jayegi).
+4. Start collecting. Tool ek tab kholega aur khud scroll karega - beech me us tab ko mat chhedo.
+5. Result me sentiment dropdown se badal sakte ho, X (cut) se row hata sakte ho.
+6. Export: Excel (11 sheets), Word, PDF (print page se "Save as PDF"), CSV.
+
+RULES (guide ke hisaab se)
+- Sirf window ke andar publish hui post rakhi jaati hai (IST). Time kabhi guess nahi hota.
+- Drop: no date, outside window, no URL, not about the subject, exact duplicate.
+- Topic T1-T5, sentiment, claim type = keyword rules.
+- Topic/sentiment approximate hain - publish se pehle row padho.
