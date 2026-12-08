@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Social Media Data Collector",
+  "version": "1.0.0",
+  "description": "Collects posts about a subject (X, YouTube, Facebook, Instagram, News) for an exact IST date window, classifies them and exports Excel / Word / PDF. Made by Amar.",
+  "permissions": ["sidePanel", "tabs", "scripting", "storage", "unlimitedStorage"],
+  "host_permissions": [
+    "https://x.com/*", "https://twitter.com/*",
+    "https://www.youtube.com/*",
+    "https://www.facebook.com/*", "https://www.instagram.com/*",
+    "https://news.google.com/*"
+  ],
+  "background": { "service_worker": "background.js" },
+  "side_panel": { "default_path": "sidepanel.html" },
+  "action": { "default_title": "Social Media Data Collector" }
+}

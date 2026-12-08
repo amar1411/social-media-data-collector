@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Social Media Data Collector</title><link rel="stylesheet" href="sidepanel.css"></head>
+<body>
+<header><h1>Social Media Data Collector</h1><span>Made by Amar</span></header>
+<p class="hint">Log in to X, Facebook, Instagram in this Chrome first. The tool only reads public posts. It opens its own tab and scrolls it.</p>
+
+<section>
+  <h3>1. Date window (IST)</h3>
+  <div class="row"><label>From<input type="datetime-local" id="from"></label><label>To<input type="datetime-local" id="to"></label></div>
+  <div class="row"><button class="sm" id="today">Today</button><button class="sm" id="yday">Yesterday</button><button class="sm" id="half">Today 00:00-12:00</button></div>
+</section>
+
+<section>
+  <h3>2. Platforms</h3>
+  <label class="chk"><input type="checkbox" id="pX" checked> X</label>
+  <label class="chk"><input type="checkbox" id="pYT" checked> YouTube</label>
+  <label class="chk"><input type="checkbox" id="pFB" checked> Facebook</label>
+  <label class="chk"><input type="checkbox" id="pIG"> Instagram</label>
+  <label class="chk"><input type="checkbox" id="pNews" checked> Google News</label>
+</section>
+
+<section>
+  <h3>3. Search terms (one per line)</h3>
+  <textarea id="terms" rows="9" placeholder="One search term per line, e.g.&#10;subject name&#10;#subjectname&#10;from:handle"></textarea>
+  <label>Subject names (comma separated). Only posts that mention one of these are kept. Leave empty to keep every post found.<input type="text" id="subject" placeholder="e.g. full name, short name, @handle"></label>
+  <div class="row"><label>Max scrolls<input type="number" id="maxRounds" value="40" min="5" max="300"></label><label>Max videos/posts to open<input type="number" id="maxOpen" value="40" min="5" max="300"></label></div>
+</section>
+
+<div class="row"><button id="start" class="main">Start collecting</button><button id="stop" disabled>Stop</button></div>
+<div id="status">Idle</div>
+<pre id="log"></pre>
+
+<section id="results" hidden>
+  <h3>Results <span id="count"></span></h3>
+  <div class="row"><select id="fSent"><option value="">All sentiment</option><option>Positive</option><option>Negative</option><option>Neutral</option></select><select id="fPlat"><option value="">All platforms</option></select><input id="fText" placeholder="search text"></div>
+  <div class="row"><button class="sm" id="xlsx">Excel</button><button class="sm" id="docx">Word</button><button class="sm" id="pdf">PDF</button><button class="sm" id="csv">CSV</button><button class="sm" id="rerun" title="Re-apply rules on the collected raw rows">Re-classify</button></div>
+  <div id="table"></div>
+</section>
+<script src="lib/classify.js"></script><script src="lib/files.js"></script><script src="lib/report.js"></script><script src="lib/scrapers.js"></script><script src="sidepanel.js"></script>
+</body></html>

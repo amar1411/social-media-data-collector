@@ -1,0 +1,18 @@
+body{font:13px/1.4 system-ui,Segoe UI,Arial,sans-serif;margin:0;padding:10px;color:#222;background:#fff}
+header{display:flex;justify-content:space-between;align-items:baseline;border-bottom:3px solid #b71c1c;margin-bottom:6px}
+h1{font-size:17px;margin:0;color:#b71c1c}header span{font-size:11px;color:#888}
+h3{font-size:13px;margin:10px 0 4px;color:#b71c1c}
+.hint{background:#fff4f4;border:1px solid #f0c0c0;padding:6px;border-radius:5px;font-size:12px}
+section{margin-bottom:6px}
+.row{display:flex;gap:6px;margin:4px 0;flex-wrap:wrap}.row label{flex:1;min-width:120px}
+label{display:block;font-size:12px;margin:4px 0}.chk{display:inline-block;margin-right:10px}
+input[type=datetime-local],input[type=number],input[type=password],input:not([type]),textarea,select{width:100%;box-sizing:border-box;padding:4px;border:1px solid #ccc;border-radius:4px;font:inherit}
+.chk input{width:auto}textarea{font-family:Consolas,monospace;font-size:12px}
+button{padding:6px 10px;border:1px solid #b71c1c;background:#fff;color:#b71c1c;border-radius:5px;cursor:pointer}
+button.main{background:#b71c1c;color:#fff;flex:1;font-weight:600}button:disabled{opacity:.4;cursor:default}button.sm{padding:3px 8px;font-size:12px}
+#status{font-weight:600;margin:6px 0}
+#log{background:#111;color:#9fe;padding:6px;border-radius:5px;max-height:150px;overflow:auto;font-size:11px;white-space:pre-wrap;margin:0}
+#table .r{border:1px solid #e3e3e3;border-radius:6px;padding:6px;margin:5px 0;position:relative}
+#table .m{font-size:11px;color:#666}#table .t{margin:3px 0;word-break:break-word}
+#table a{font-size:11px;color:#1565c0}.x{position:absolute;right:4px;top:4px;border:none;color:#b71c1c;font-size:16px;line-height:1;padding:0 4px}
+.Positive{color:#2e7d32}.Negative{color:#c62828}.Neutral{color:#666}
